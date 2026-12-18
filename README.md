@@ -5,7 +5,7 @@ title:Machine-Learning-Generated Structural Descriptors for Composition-Based Ba
 ## Repository Structure
 
 - `scripts/`: Python scripts used in the study
-- `data/`: Input data files required for calculations
+- `data/`: The input data files required for the calculations were provided by Nakajima et al. (https://doi.org/10.1021/acs.jpclett.7b02203).
 
 ## Computational Environment
 
@@ -14,7 +14,7 @@ The calculations were performed using Docker with the following environment:
 - Docker image: `pytorch/pytorch:1.13.1-cuda11.6-cudnn8-runtime`
 - PyTorch: 1.13.1
 - CUDA: 11.6
-- Python: Please refer to the Docker image and requirements file.
+- Python
 
 
 ## How to Run
